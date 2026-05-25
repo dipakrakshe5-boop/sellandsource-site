@@ -21,7 +21,6 @@
       line-height: 1.6;
     }
 
-    /* Header */
     header {
       background: #fff;
       padding: 15px 0;
@@ -114,7 +113,6 @@
       background: #0052a3 !important;
     }
 
-    /* Mobile menu toggle */
     .menu-toggle {
       display: none;
       flex-direction: column;
@@ -129,7 +127,6 @@
       transition: 0.3s;
     }
 
-    /* Page Content */
     .page {
       display: none;
       min-height: calc(100vh - 200px);
@@ -139,7 +136,6 @@
       display: block;
     }
 
-    /* Hero Section */
     .hero {
       display: flex;
       align-items: center;
@@ -235,7 +231,6 @@
       opacity: 0.8;
     }
 
-    /* Page Styles */
     .page-content {
       padding: 60px 0;
       background: #fff;
@@ -275,7 +270,6 @@
       margin-bottom: 10px;
     }
 
-    /* Features Section */
     .features {
       padding: 80px 0;
       background: #fff;
@@ -334,7 +328,6 @@
       color: #6b7280;
     }
 
-    /* Pricing Cards */
     .pricing-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -399,7 +392,6 @@
       margin-right: 10px;
     }
 
-    /* How it Works */
     .how-it-works {
       padding: 80px 0;
       background: #f8fafc;
@@ -447,7 +439,6 @@
       color: #6b7280;
     }
 
-    /* FAQ Section */
     .faq-item {
       background: #fff;
       border-radius: 10px;
@@ -483,7 +474,6 @@
       max-height: 200px;
     }
 
-    /* CTA Section */
     .cta {
       background: linear-gradient(135deg, #0066cc 0%, #004499 100%);
       color: white;
@@ -502,7 +492,6 @@
       opacity: 0.9;
     }
 
-    /* Footer */
     footer {
       background: #1f2937;
       color: #ddd;
@@ -565,7 +554,6 @@
       color: #9ca3af;
     }
 
-    /* Contact Modal */
     .modal {
       display: none;
       position: fixed;
@@ -654,7 +642,6 @@
       background: #0052a3;
     }
 
-    /* Success message */
     .success-message {
       background: #d4edda;
       border: 1px solid #c3e6cb;
@@ -665,7 +652,6 @@
       display: none;
     }
 
-    /* Responsive Design */
     @media(max-width: 768px) {
       .nav-center {
         display: none;
@@ -722,9 +708,12 @@
         justify-content: center;
         gap: 20px;
       }
+
+      #contact .container > div {
+        grid-template-columns: 1fr !important;
+      }
     }
 
-    /* Loading Animation */
     .loading {
       display: inline-block;
       width: 20px;
@@ -740,7 +729,6 @@
       100% { transform: rotate(360deg); }
     }
 
-    /* Animations */
     @keyframes fadeInUp {
       from {
         opacity: 0;
@@ -788,13 +776,189 @@
 
   <!-- Home Page -->
   <div id="home" class="page active">
-    <!-- Hero Section -->
     <section class="hero">
       <div class="container hero">
         <div class="hero-content">
-          <h1>Connect OEMs & Vendors Globally</h1>
+          <h1>Connect OEMs &amp; Vendors Globally</h1>
           <p>The premier B2B platform for manufacturers and suppliers. Streamline sourcing, discover verified partners, and accelerate business growth worldwide.</p>
           <div class="btn-container">
+            <a href="#" class="btn btn-primary" onclick="openModal('signupModal', 'oem')">
+              <i class="fas fa-industry"></i> I'm an OEM
+            </a>
+            <a href="#" class="btn btn-secondary" onclick="openModal('signupModal', 'vendor')">
+              <i class="fas fa-truck"></i> I'm a Vendor
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">500+</span>
+              <span class="stat-label">Active OEMs</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">2,000+</span>
+              <span class="stat-label">Verified Vendors</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">Countries</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2>Why Choose Sell &amp; Source?</h2>
+        <p class="features-subtitle">Powerful tools designed to streamline your sourcing and selling processes</p>
+        <div class="features-grid">
+          <div class="feature-card">
+            <i class="fas fa-shield-alt feature-icon"></i>
+            <h3>Verified Partners</h3>
+            <p>All partners undergo thorough verification including business licenses and quality assessments.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-search feature-icon"></i>
+            <h3>Smart Matching</h3>
+            <p>AI-powered algorithm connects you with the most relevant partners based on your requirements.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-globe feature-icon"></i>
+            <h3>Global Reach</h3>
+            <p>Access manufacturers and suppliers from over 50 countries with real-time communication.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Features Page -->
+  <div id="features" class="page">
+    <section class="page-content">
+      <div class="container">
+        <h1>Platform Features</h1>
+        <div class="features-grid">
+          <div class="feature-card">
+            <i class="fas fa-shield-alt feature-icon"></i>
+            <h3>Verified Partners</h3>
+            <p>Comprehensive verification process including business registration, certifications, quality audits, and financial background checks.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-search feature-icon"></i>
+            <h3>Advanced Search</h3>
+            <p>Filter by industry, location, certifications, capacity, and more. Save searches and get notifications for new matches.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-globe feature-icon"></i>
+            <h3>Global Network</h3>
+            <p>Connect with partners across 50+ countries with multi-language support and local market expertise.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-comments feature-icon"></i>
+            <h3>Secure Messaging</h3>
+            <p>Built-in communication tools with file sharing, video calls, and automated translation services.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-chart-line feature-icon"></i>
+            <h3>Market Analytics</h3>
+            <p>Real-time market data, pricing trends, supplier performance metrics, and competitive intelligence.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-file-contract feature-icon"></i>
+            <h3>Contract Management</h3>
+            <p>Digital contract creation, e-signature integration, and automated compliance tracking.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- How It Works Page -->
+  <div id="how-it-works" class="page">
+    <section class="page-content">
+      <div class="container">
+        <h1>How Sell &amp; Source Works</h1>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Create Your Profile</h3>
+            <p>Register your company with detailed information about capabilities, certifications, and business requirements. Upload necessary documents for verification.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>Get Verified</h3>
+            <p>Our team reviews your profile and documentation. Verified partners receive badges and priority visibility in search results.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Search &amp; Discover</h3>
+            <p>Use advanced filters to find potential partners. Browse profiles, compare capabilities, and review ratings from other users.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">4</div>
+            <h3>Connect &amp; Communicate</h3>
+            <p>Send connection requests, exchange messages, share documents, and schedule video meetings through our platform.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">5</div>
+            <h3>Negotiate &amp; Contract</h3>
+            <p>Discuss terms, negotiate prices, and create binding contracts using our integrated legal and payment tools.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">6</div>
+            <h3>Manage Relationships</h3>
+            <p>Track ongoing projects, monitor performance, provide feedback, and build long-term business partnerships.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Pricing Page -->
+  <div id="pricing" class="page">
+    <section class="page-content">
+      <div class="container">
+        <h1>Choose Your Plan</h1>
+        <p style="text-align: center; color: #6b7280; margin-bottom: 40px;">Select the perfect plan for your business needs</p>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3 class="plan-name">Starter</h3>
+            <div class="plan-price">Free</div>
+            <div class="plan-period">Forever</div>
+            <ul class="plan-features">
+              <li><i class="fas fa-check"></i> Basic company profile</li>
+              <li><i class="fas fa-check"></i> Limited search results (10/month)</li>
+              <li><i class="fas fa-check"></i> Basic messaging</li>
+              <li><i class="fas fa-check"></i> Community support</li>
+            </ul>
+            <a href="#" class="btn btn-primary" onclick="openModal('signupModal')">Get Started</a>
+          </div>
+          <div class="pricing-card featured">
+            <h3 class="plan-name">Professional</h3>
+            <div class="plan-price">$99</div>
+            <div class="plan-period">per month</div>
+            <ul class="plan-features">
+              <li><i class="fas fa-check"></i> Enhanced company profile</li>
+              <li><i class="fas fa-check"></i> Unlimited searches</li>
+              <li><i class="fas fa-check"></i> Advanced messaging &amp; video calls</li>
+              <li><i class="fas fa-check"></i> Market analytics</li>
+              <li><i class="fas fa-check"></i> Priority support</li>
+              <li><i class="fas fa-check"></i> Contract management tools</li>
+            </ul>
+            <a href="#" class="btn btn-primary" onclick="openModal('signupModal')">Start Free Trial</a>
+          </div>
+          <div class="pricing-card">
+            <h3 class="plan-name">Enterprise</h3>
+            <div class="plan-price">Custom</div>
+            <div class="plan-period">Contact us</div>
+            <ul class="plan-features">
+              <li><i class="fas fa-check"></i> Everything in Professional</li>
+              <li><i class="fas fa-check"></i> Custom integrations</li>
+              <li><i class="fas fa-check"></i> Dedicated account manager</li>
+              <li><i class="fas fa-check"></i> Advanced analytics</li>
+              <li><i class="fas fa-check"></i> White-label options</li>
+              <li><i class="fas fa-check"></i> 24/7 priority support</li>
+            </ul>
             <a href="#" class="btn btn-primary" onclick="openModal('contactModal')">Contact Sales</a>
           </div>
         </div>
@@ -806,14 +970,14 @@
   <div id="about" class="page">
     <section class="page-content">
       <div class="container">
-        <h1>About Sell & Source</h1>
-        
+        <h1>About Sell &amp; Source</h1>
+
         <h2>Our Mission</h2>
         <p>To revolutionize global B2B commerce by creating the most trusted, efficient, and comprehensive platform connecting Original Equipment Manufacturers (OEMs) with qualified vendors and suppliers worldwide.</p>
-        
+
         <h2>Our Story</h2>
-        <p>Founded in 2025, Sell & Source emerged from the recognition that traditional sourcing methods were inefficient, time-consuming, and often unreliable. Our founders, with decades of experience in manufacturing and supply chain management, envisioned a digital platform that would transform how businesses discover, evaluate, and partner with each other.</p>
-        
+        <p>Founded in 2025, Sell &amp; Source emerged from the recognition that traditional sourcing methods were inefficient, time-consuming, and often unreliable. Our founders, with decades of experience in manufacturing and supply chain management, envisioned a digital platform that would transform how businesses discover, evaluate, and partner with each other.</p>
+
         <h2>What Sets Us Apart</h2>
         <ul>
           <li><strong>Rigorous Verification:</strong> Every company undergoes comprehensive background checks, certification reviews, and quality assessments before joining our platform.</li>
@@ -822,16 +986,16 @@
           <li><strong>End-to-End Support:</strong> From initial discovery to contract completion and ongoing relationship management.</li>
           <li><strong>Data Security:</strong> Enterprise-grade security ensuring all business information and communications remain confidential.</li>
         </ul>
-        
+
         <h2>Our Values</h2>
         <p><strong>Trust:</strong> Building confidence through transparency and verification.</p>
         <p><strong>Innovation:</strong> Continuously improving our platform with cutting-edge technology.</p>
         <p><strong>Partnership:</strong> Success comes from long-term, mutually beneficial relationships.</p>
         <p><strong>Excellence:</strong> Commitment to the highest standards in everything we do.</p>
-        
+
         <h2>Leadership Team</h2>
         <p>Our diverse leadership team brings together expertise from manufacturing, technology, finance, and international trade, ensuring we understand the complexities of global commerce and can deliver solutions that truly serve our users' needs.</p>
-        
+
         <div style="text-align: center; margin-top: 40px;">
           <a href="#" class="btn btn-primary" onclick="openModal('contactModal')">Get in Touch</a>
         </div>
@@ -844,31 +1008,31 @@
     <section class="page-content">
       <div class="container">
         <h1>Contact Us</h1>
-        
+
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px;">
           <div>
             <h2>Get in Touch</h2>
             <p>Have questions about our platform? Want to schedule a demo? Our team is here to help you succeed.</p>
-            
+
             <div style="margin: 30px 0;">
               <h3><i class="fas fa-map-marker-alt" style="color: #0066cc; margin-right: 10px;"></i>Address</h3>
               <p>123 Business Avenue, Suite 500<br>
               Mumbai, Maharashtra 400001<br>
               India</p>
             </div>
-            
+
             <div style="margin: 30px 0;">
               <h3><i class="fas fa-phone" style="color: #0066cc; margin-right: 10px;"></i>Phone</h3>
               <p>+91 22 1234 5678<br>
               +91 98765 43210</p>
             </div>
-            
+
             <div style="margin: 30px 0;">
               <h3><i class="fas fa-envelope" style="color: #0066cc; margin-right: 10px;"></i>Email</h3>
               <p>info@sellandsource.com<br>
               support@sellandsource.com</p>
             </div>
-            
+
             <div style="margin: 30px 0;">
               <h3><i class="fas fa-clock" style="color: #0066cc; margin-right: 10px;"></i>Business Hours</h3>
               <p>Monday - Friday: 9:00 AM - 6:00 PM IST<br>
@@ -876,7 +1040,7 @@
               Sunday: Closed</p>
             </div>
           </div>
-          
+
           <div>
             <div style="background: #f8fafc; padding: 30px; border-radius: 15px;">
               <h3>Send us a Message</h3>
@@ -917,19 +1081,19 @@
     </section>
   </div>
 
-  <!-- FAQ Section -->
+  <!-- FAQ Page -->
   <div id="faq" class="page">
     <section class="page-content">
       <div class="container">
         <h1>Frequently Asked Questions</h1>
-        
+
         <div class="faq-item">
           <div class="faq-question" onclick="toggleFaq(this)">
-            <span>What is Sell & Source?</span>
+            <span>What is Sell &amp; Source?</span>
             <i class="fas fa-chevron-down"></i>
           </div>
           <div class="faq-answer">
-            <p>Sell & Source is a comprehensive B2B platform that connects Original Equipment Manufacturers (OEMs) with verified vendors and suppliers globally. We facilitate secure partnerships through advanced matching technology, verification processes, and integrated communication tools.</p>
+            <p>Sell &amp; Source is a comprehensive B2B platform that connects Original Equipment Manufacturers (OEMs) with verified vendors and suppliers globally. We facilitate secure partnerships through advanced matching technology, verification processes, and integrated communication tools.</p>
           </div>
         </div>
 
@@ -959,7 +1123,7 @@
             <i class="fas fa-chevron-down"></i>
           </div>
           <div class="faq-answer">
-            <p>We serve all major industries including Automotive, Electronics, Textiles, Machinery, Chemicals, Food & Beverages, Pharmaceuticals, and more. Our platform is designed to accommodate diverse manufacturing and sourcing needs.</p>
+            <p>We serve all major industries including Automotive, Electronics, Textiles, Machinery, Chemicals, Food &amp; Beverages, Pharmaceuticals, and more. Our platform is designed to accommodate diverse manufacturing and sourcing needs.</p>
           </div>
         </div>
 
@@ -992,34 +1156,34 @@
       <div class="container">
         <h1>Terms of Service</h1>
         <p><em>Last updated: August 30, 2025</em></p>
-        
+
         <h2>1. Acceptance of Terms</h2>
-        <p>By accessing and using Sell & Source platform, you accept and agree to be bound by the terms and provision of this agreement.</p>
-        
+        <p>By accessing and using Sell &amp; Source platform, you accept and agree to be bound by the terms and provision of this agreement.</p>
+
         <h2>2. Platform Description</h2>
-        <p>Sell & Source is a business-to-business platform that facilitates connections between OEMs and vendors. We provide tools for communication, verification, and business relationship management.</p>
-        
+        <p>Sell &amp; Source is a business-to-business platform that facilitates connections between OEMs and vendors. We provide tools for communication, verification, and business relationship management.</p>
+
         <h2>3. User Accounts</h2>
         <p>Users must provide accurate, current, and complete information during registration. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.</p>
-        
+
         <h2>4. Acceptable Use</h2>
         <p>Users agree to use the platform only for legitimate business purposes. Prohibited activities include but are not limited to: fraudulent activities, harassment, spam, violation of intellectual property rights, and any illegal activities.</p>
-        
+
         <h2>5. Verification Process</h2>
-        <p>All users undergo a verification process. Sell & Source reserves the right to verify submitted information and may request additional documentation. False information may result in account suspension or termination.</p>
-        
+        <p>All users undergo a verification process. Sell &amp; Source reserves the right to verify submitted information and may request additional documentation. False information may result in account suspension or termination.</p>
+
         <h2>6. Fees and Payments</h2>
         <p>Subscription fees are charged according to the selected plan. Fees are non-refundable except as required by law. We reserve the right to change pricing with 30 days notice.</p>
-        
+
         <h2>7. Limitation of Liability</h2>
-        <p>Sell & Source facilitates connections but is not responsible for the quality, safety, legality, or any other aspect of products or services exchanged between users. Users engage with each other at their own risk.</p>
-        
+        <p>Sell &amp; Source facilitates connections but is not responsible for the quality, safety, legality, or any other aspect of products or services exchanged between users. Users engage with each other at their own risk.</p>
+
         <h2>8. Termination</h2>
         <p>Either party may terminate this agreement at any time. Upon termination, your right to use the platform ceases immediately.</p>
-        
+
         <h2>9. Governing Law</h2>
         <p>These terms are governed by the laws of India. Any disputes will be resolved in the courts of Mumbai, Maharashtra.</p>
-        
+
         <h2>10. Contact Information</h2>
         <p>For questions about these Terms of Service, please contact us at legal@sellandsource.com</p>
       </div>
@@ -1032,10 +1196,10 @@
       <div class="container">
         <h1>Privacy Policy</h1>
         <p><em>Last updated: August 30, 2025</em></p>
-        
+
         <h2>1. Information We Collect</h2>
         <p>We collect information you provide directly (registration details, company information, communications) and automatically (usage data, device information, cookies).</p>
-        
+
         <h2>2. How We Use Your Information</h2>
         <ul>
           <li>Provide and maintain our services</li>
@@ -1044,25 +1208,25 @@
           <li>Send important updates and marketing communications</li>
           <li>Ensure platform security and prevent fraud</li>
         </ul>
-        
+
         <h2>3. Information Sharing</h2>
         <p>We do not sell personal information. We may share information with verified partners (with your consent), service providers (under strict agreements), or as required by law.</p>
-        
+
         <h2>4. Data Security</h2>
         <p>We implement industry-standard security measures including encryption, secure servers, and regular security audits to protect your information.</p>
-        
+
         <h2>5. Your Rights</h2>
         <p>You have the right to access, update, delete, or export your personal information. You can also opt-out of marketing communications at any time.</p>
-        
+
         <h2>6. Cookies</h2>
         <p>We use cookies to enhance user experience, analyze platform usage, and provide personalized content. You can manage cookie preferences in your browser settings.</p>
-        
+
         <h2>7. International Transfers</h2>
         <p>Your information may be transferred to and processed in countries other than your residence. We ensure appropriate safeguards are in place for such transfers.</p>
-        
+
         <h2>8. Changes to Privacy Policy</h2>
         <p>We may update this policy periodically. We will notify users of significant changes via email or platform notifications.</p>
-        
+
         <h2>9. Contact Us</h2>
         <p>For privacy-related questions, contact our Data Protection Officer at privacy@sellandsource.com</p>
       </div>
@@ -1074,7 +1238,7 @@
     <div class="container">
       <div class="footer-content">
         <div class="footer-column">
-          <h3>Sell & Source</h3>
+          <h3>Sell &amp; Source</h3>
           <p>The leading global platform connecting OEMs and vendors for sustainable business growth and partnership development.</p>
           <div class="social-icons">
             <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -1112,7 +1276,7 @@
         </div>
       </div>
       <div class="copyright">
-        <p>&copy; 2025 Sell & Source. All rights reserved. | Empowering global business connections.</p>
+        <p>&copy; 2025 Sell &amp; Source. All rights reserved. | Empowering global business connections.</p>
       </div>
     </div>
   </footer>
@@ -1121,7 +1285,7 @@
   <div id="signupModal" class="modal">
     <div class="modal-content">
       <span class="close" onclick="closeModal('signupModal')">&times;</span>
-      <h2>Join Sell & Source</h2>
+      <h2>Join Sell &amp; Source</h2>
       <div class="success-message" id="signupSuccess">
         <i class="fas fa-check-circle"></i> Thank you for your interest! We'll contact you soon with next steps.
       </div>
@@ -1139,8 +1303,8 @@
           <input type="text" id="companyName" required>
         </div>
         <div class="form-group">
-          <label for="contactName">Contact Person:</label>
-          <input type="text" id="contactName" required>
+          <label for="contactPersonName">Contact Person:</label>
+          <input type="text" id="contactPersonName" required>
         </div>
         <div class="form-group">
           <label for="email">Email Address:</label>
@@ -1155,14 +1319,14 @@
           <select id="industry" required>
             <option value="">Select industry</option>
             <option value="automotive">Automotive</option>
-            <option value="electronics">Electronics & Technology</option>
-            <option value="textiles">Textiles & Apparel</option>
+            <option value="electronics">Electronics &amp; Technology</option>
+            <option value="textiles">Textiles &amp; Apparel</option>
             <option value="machinery">Industrial Machinery</option>
-            <option value="chemicals">Chemicals & Materials</option>
-            <option value="food">Food & Beverages</option>
+            <option value="chemicals">Chemicals &amp; Materials</option>
+            <option value="food">Food &amp; Beverages</option>
             <option value="pharmaceutical">Pharmaceutical</option>
-            <option value="aerospace">Aerospace & Defense</option>
-            <option value="construction">Construction & Infrastructure</option>
+            <option value="aerospace">Aerospace &amp; Defense</option>
+            <option value="construction">Construction &amp; Infrastructure</option>
             <option value="other">Other</option>
           </select>
         </div>
@@ -1251,92 +1415,60 @@
   </div>
 
   <script>
-    // Page navigation
     function showPage(pageId) {
-      // Hide all pages
       const pages = document.querySelectorAll('.page');
       pages.forEach(page => page.classList.remove('active'));
-      
-      // Show selected page
       document.getElementById(pageId).classList.add('active');
-      
-      // Scroll to top
       window.scrollTo(0, 0);
-      
-      // Close mobile menu if open
-      const navLinks = document.getElementById('navLinks');
-      navLinks.classList.remove('active');
+      document.getElementById('navLinks').classList.remove('active');
     }
 
-    // Mobile menu toggle
     function toggleMenu() {
-      const navLinks = document.getElementById('navLinks');
-      navLinks.classList.toggle('active');
+      document.getElementById('navLinks').classList.toggle('active');
     }
 
-    // Modal functions
-    function openModal(modalId, userType = '') {
+    function openModal(modalId, userType) {
       const modal = document.getElementById(modalId);
       modal.style.display = 'block';
-      
-      // Pre-select user type if provided
-      if (userType && modalId === 'signupModal') {
-        document.getElementById('userType').value = userType;
-      }
-      
-      // Reset forms and hide success messages
       const form = modal.querySelector('form');
       const successMsg = modal.querySelector('.success-message');
       if (form) form.reset();
       if (successMsg) successMsg.style.display = 'none';
+      if (userType && modalId === 'signupModal') {
+        document.getElementById('userType').value = userType;
+      }
     }
 
     function closeModal(modalId) {
       document.getElementById(modalId).style.display = 'none';
     }
 
-    // Close modal when clicking outside
     window.onclick = function(event) {
-      const modals = document.querySelectorAll('.modal');
-      modals.forEach(modal => {
+      document.querySelectorAll('.modal').forEach(modal => {
         if (event.target === modal) {
           modal.style.display = 'none';
         }
       });
-    }
+    };
 
-    // FAQ Toggle
     function toggleFaq(element) {
       const answer = element.nextElementSibling;
       const icon = element.querySelector('i');
-      
       answer.classList.toggle('active');
-      
-      if (answer.classList.contains('active')) {
-        icon.style.transform = 'rotate(180deg)';
-      } else {
-        icon.style.transform = 'rotate(0deg)';
-      }
+      icon.style.transform = answer.classList.contains('active') ? 'rotate(180deg)' : 'rotate(0deg)';
     }
 
-    // Form submissions
     document.getElementById('signupForm').addEventListener('submit', function(e) {
       e.preventDefault();
       const submitBtn = document.getElementById('submitText');
       const loading = document.getElementById('submitLoading');
       const successMsg = document.getElementById('signupSuccess');
-      
-      // Show loading
       submitBtn.style.display = 'none';
       loading.style.display = 'inline-block';
-      
-      // Simulate form submission
       setTimeout(() => {
         loading.style.display = 'none';
         submitBtn.style.display = 'inline';
         successMsg.style.display = 'block';
-        
-        // Reset form after 3 seconds
         setTimeout(() => {
           this.reset();
           successMsg.style.display = 'none';
@@ -1349,18 +1481,12 @@
       const submitBtn = document.getElementById('contactSubmitText');
       const loading = document.getElementById('contactSubmitLoading');
       const successMsg = document.getElementById('contactSuccess');
-      
-      // Show loading
       submitBtn.style.display = 'none';
       loading.style.display = 'inline-block';
-      
-      // Simulate form submission
       setTimeout(() => {
         loading.style.display = 'none';
         submitBtn.style.display = 'inline';
         successMsg.style.display = 'block';
-        
-        // Reset form after 3 seconds
         setTimeout(() => {
           this.reset();
           successMsg.style.display = 'none';
@@ -1368,209 +1494,10 @@
       }, 2000);
     });
 
-    // Contact page form
     document.getElementById('contactPageForm').addEventListener('submit', function(e) {
       e.preventDefault();
       alert('Thank you for your message! We will get back to you soon.');
       this.reset();
     });
 
-    // Smooth scrolling for anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth'
-          });
-        }
-      });
-    });
-
-    // Initialize page
-    document.addEventListener('DOMContentLoaded', function() {
-      // Show home page by default
-      showPage('home');
-    });
-  </script>
-</body>
-</html>openModal('signupModal', 'oem')">
-              <i class="fas fa-industry"></i> I'm an OEM
-            </a>
-            <a href="#" class="btn btn-secondary" onclick="openModal('signupModal', 'vendor')">
-              <i class="fas fa-truck"></i> I'm a Vendor
-            </a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat">
-              <span class="stat-number">500+</span>
-              <span class="stat-label">Active OEMs</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number">2,000+</span>
-              <span class="stat-label">Verified Vendors</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number">50+</span>
-              <span class="stat-label">Countries</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Quick Features Preview -->
-    <section class="features">
-      <div class="container">
-        <h2>Why Choose Sell & Source?</h2>
-        <p class="features-subtitle">Powerful tools designed to streamline your sourcing and selling processes</p>
-        <div class="features-grid">
-          <div class="feature-card">
-            <i class="fas fa-shield-alt feature-icon"></i>
-            <h3>Verified Partners</h3>
-            <p>All partners undergo thorough verification including business licenses and quality assessments.</p>
-          </div>
-          <div class="feature-card">
-            <i class="fas fa-search feature-icon"></i>
-            <h3>Smart Matching</h3>
-            <p>AI-powered algorithm connects you with the most relevant partners based on your requirements.</p>
-          </div>
-          <div class="feature-card">
-            <i class="fas fa-globe feature-icon"></i>
-            <h3>Global Reach</h3>
-            <p>Access manufacturers and suppliers from over 50 countries with real-time communication.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- Features Page -->
-  <div id="features" class="page">
-    <section class="page-content">
-      <div class="container">
-        <h1>Platform Features</h1>
-        <div class="features-grid">
-          <div class="feature-card">
-            <i class="fas fa-shield-alt feature-icon"></i>
-            <h3>Verified Partners</h3>
-            <p>Comprehensive verification process including business registration, certifications, quality audits, and financial background checks.</p>
-          </div>
-          <div class="feature-card">
-            <i class="fas fa-search feature-icon"></i>
-            <h3>Advanced Search</h3>
-            <p>Filter by industry, location, certifications, capacity, and more. Save searches and get notifications for new matches.</p>
-          </div>
-          <div class="feature-card">
-            <i class="fas fa-globe feature-icon"></i>
-            <h3>Global Network</h3>
-            <p>Connect with partners across 50+ countries with multi-language support and local market expertise.</p>
-          </div>
-          <div class="feature-card">
-            <i class="fas fa-comments feature-icon"></i>
-            <h3>Secure Messaging</h3>
-            <p>Built-in communication tools with file sharing, video calls, and automated translation services.</p>
-          </div>
-          <div class="feature-card">
-            <i class="fas fa-chart-line feature-icon"></i>
-            <h3>Market Analytics</h3>
-            <p>Real-time market data, pricing trends, supplier performance metrics, and competitive intelligence.</p>
-          </div>
-          <div class="feature-card">
-            <i class="fas fa-file-contract feature-icon"></i>
-            <h3>Contract Management</h3>
-            <p>Digital contract creation, e-signature integration, and automated compliance tracking.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- How It Works Page -->
-  <div id="how-it-works" class="page">
-    <section class="page-content">
-      <div class="container">
-        <h1>How Sell & Source Works</h1>
-        <div class="steps">
-          <div class="step">
-            <div class="step-number">1</div>
-            <h3>Create Your Profile</h3>
-            <p>Register your company with detailed information about capabilities, certifications, and business requirements. Upload necessary documents for verification.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">2</div>
-            <h3>Get Verified</h3>
-            <p>Our team reviews your profile and documentation. Verified partners receive badges and priority visibility in search results.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">3</div>
-            <h3>Search & Discover</h3>
-            <p>Use advanced filters to find potential partners. Browse profiles, compare capabilities, and review ratings from other users.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">4</div>
-            <h3>Connect & Communicate</h3>
-            <p>Send connection requests, exchange messages, share documents, and schedule video meetings through our platform.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">5</div>
-            <h3>Negotiate & Contract</h3>
-            <p>Discuss terms, negotiate prices, and create binding contracts using our integrated legal and payment tools.</p>
-          </div>
-          <div class="step">
-            <div class="step-number">6</div>
-            <h3>Manage Relationships</h3>
-            <p>Track ongoing projects, monitor performance, provide feedback, and build long-term business partnerships.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- Pricing Page -->
-  <div id="pricing" class="page">
-    <section class="page-content">
-      <div class="container">
-        <h1>Choose Your Plan</h1>
-        <p style="text-align: center; color: #6b7280; margin-bottom: 40px;">Select the perfect plan for your business needs</p>
-        <div class="pricing-grid">
-          <div class="pricing-card">
-            <h3 class="plan-name">Starter</h3>
-            <div class="plan-price">Free</div>
-            <div class="plan-period">Forever</div>
-            <ul class="plan-features">
-              <li><i class="fas fa-check"></i> Basic company profile</li>
-              <li><i class="fas fa-check"></i> Limited search results (10/month)</li>
-              <li><i class="fas fa-check"></i> Basic messaging</li>
-              <li><i class="fas fa-check"></i> Community support</li>
-            </ul>
-            <a href="#" class="btn btn-primary" onclick="openModal('signupModal')">Get Started</a>
-          </div>
-          <div class="pricing-card featured">
-            <h3 class="plan-name">Professional</h3>
-            <div class="plan-price">$99</div>
-            <div class="plan-period">per month</div>
-            <ul class="plan-features">
-              <li><i class="fas fa-check"></i> Enhanced company profile</li>
-              <li><i class="fas fa-check"></i> Unlimited searches</li>
-              <li><i class="fas fa-check"></i> Advanced messaging & video calls</li>
-              <li><i class="fas fa-check"></i> Market analytics</li>
-              <li><i class="fas fa-check"></i> Priority support</li>
-              <li><i class="fas fa-check"></i> Contract management tools</li>
-            </ul>
-            <a href="#" class="btn btn-primary" onclick="openModal('signupModal')">Start Free Trial</a>
-          </div>
-          <div class="pricing-card">
-            <h3 class="plan-name">Enterprise</h3>
-            <div class="plan-price">Custom</div>
-            <div class="plan-period">Contact us</div>
-            <ul class="plan-features">
-              <li><i class="fas fa-check"></i> Everything in Professional</li>
-              <li><i class="fas fa-check"></i> Custom integrations</li>
-              <li><i class="fas fa-check"></i> Dedicated account manager</li>
-              <li><i class="fas fa-check"></i> Advanced analytics</li>
-              <li><i class="fas fa-check"></i> White-label options</li>
-              <li><i class="fas fa-check"></i> 24/7 priority support</li>
-            </ul>
-            <a href="#" class="btn btn-primary" onclick="
+    doc
